@@ -1,0 +1,75 @@
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+.game-board{
+  width: 100%;
+  height: 700px;
+  border: 0cm   ;  
+  margin: 0 auto;
+  position: relative;
+  overflow: hidden;
+}
+.caixa{
+position: absolute;
+bottom: -2px;
+width: 145px;
+animation: caixa-animation 1s infinite linear;
+}
+.gato{
+width: 130px;
+position: absolute;
+bottom: 0;
+}
+.pulo{
+animation: pulo 500ms ease-out;
+}
+.cidade{
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 200%; 
+  animation: cidade-animation 20s linear infinite;
+  z-index: -1; 
+}
+
+body{ 
+   background-color: #0d0b16;
+   margin: 5%;
+}
+
+@keyframes cidade-animation{
+from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-20%);
+  }
+}
+@keyframes caixa-animation{
+ from {
+right: -145px;
+}  
+ to {
+right: 100%;
+ }
+ }
+@keyframes pulo{
+0%{
+bottom: 0;
+}
+40%{
+bottom: 230px;
+}
+50%{
+bottom: 230px;
+}
+60%{
+bottom: 230px;
+}
+100%{
+bottom: 0;
+}
+}
